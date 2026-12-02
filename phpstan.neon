@@ -1,0 +1,9 @@
+parameters:
+  level: 8
+  bootstrapFiles:
+    - phpstan-bootstrap.php
+  paths:
+    - app
+    - config
+    - bin
+  tmpDir: .phpstan.cache

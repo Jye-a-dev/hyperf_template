@@ -1,0 +1,29 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment
+.env
+.env.*.local
+!.env.example
+
+# Hyperf runtime & proxy cache
+/runtime/
+*.pid
+*.log
+
+# IDE & OS
+/.idea/
+/.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Static analysis cache
+.phpstan.cache/
+.phpunit.result.cache
+
+.env.local
+.venv/
+__pycache__/

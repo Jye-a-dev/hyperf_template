@@ -1,0 +1,30 @@
+{
+  "name": "hyperf-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hyperf v3.1+ REST API template tooling",
+  "scripts": {
+    "dev": "node scripts/run-hyperf.mjs dev",
+    "build": "node scripts/run-hyperf.mjs build",
+    "start": "node scripts/run-hyperf.mjs start",
+    "type-check": "php vendor/bin/phpstan analyse",
+    "lint": "php vendor/bin/pint --test",
+    "format": "php vendor/bin/pint && npx prettier --write .",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "*.php": [
+      "php ./vendor/bin/pint --test"
+    ],
+    "*.{json,md,yml,yaml,cjs}": [
+      "npx prettier --check"
+    ]
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.1"
+  }
+}
